@@ -1,6 +1,6 @@
 # Atividade: Primeiro Teste de Software
 
-**Estudante(s):** [a confirmar]
+**Estudante:** Hugo Symon
 
 **Curso e período:** Bacharelado em Sistemas de Informação, 8º período
 

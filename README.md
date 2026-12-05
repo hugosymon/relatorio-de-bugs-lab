@@ -23,13 +23,32 @@ SauceDemo (https://www.saucedemo.com/)
 - CT-03: Adicionar produto ao carrinho.
 - CT-04: Imagens dos produtos com o usuário problem_user.
 
-Evidências do Qase pendentes.
+![CT-01](ct-01.png)
+
+![CT-02](ct-02.png)
+
+![CT-03](ct-03.png)
+
+![CT-04](ct-04.png)
 
 ## Execução
-Pendente de execução manual e registro no Qase.
+A execução manual tem capturas do CT-02, CT-03 e CT-04. O CT-01 na tabela corresponde à verificação assistida no Chrome local, pois não há uma captura separada desse caso na execução manual.
+
+| Caso | Resultado observado | Veredito da verificação |
+| --- | --- | --- |
+| CT-01 | A página Products foi exibida. | Passed |
+| CT-02 | O login foi recusado com uma mensagem de credenciais inválidas. | Passed |
+| CT-03 | O botão mudou para Remove e o carrinho mostrou 1. | Passed |
+| CT-04 | Seis produtos exibiram a mesma imagem. | Failed |
+
+[CT-02: login recusado](manual-ct-02.png) · [CT-03: produto adicionado](manual-ct-03-catalogo.png) · [CT-03: carrinho](manual-ct-03-carrinho.png) · [CT-04: imagens repetidas](manual-ct-04.png)
+
+[Ciclo 1 no Qase](https://app.qase.io/run/ECQ/dashboard/1)
+
+![Resumo do Ciclo 1 no Qase](execucao.png)
 
 ## Defeito encontrado
-Pendente de confirmação e publicação da issue.
+O CT-04 mostrou a mesma foto de um cachorro em produtos diferentes. [Captura da verificação assistida](saucedemo-ct-04.png). [Issue #1](https://github.com/hugosymon/relatorio-de-bugs-lab/issues/1).
 
 ## Respostas às perguntas para refletir
 1. O resultado esperado é definido antes da execução para estabelecer um critério independente e evitar aceitar um comportamento incorreto como normal.
